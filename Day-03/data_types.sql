@@ -1,4 +1,4 @@
-CREATE TBALE employees(
+CREATE TABLE employees(
   emp_id INT PRIMARY KEY,
   name VARCHAR(50) NOT NULL,
   email VARCHAR(100) UNIQUE,
