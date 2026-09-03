@@ -18,8 +18,9 @@ VALUES
 (4, 'Noor', 'saikhnoorooddin@gamil.com', 23, 60000, 'Marketing'),
 (5, 'Ali', 'alishaikh@gmail.com', 25, 70000, 'IT');
 
---------------Use of Where Clause in Different terms----------------
+SELECT * FROM employees;
 
+--------------Use of Where Clause in Different terms----------------
 --1-->
 SELECT *                    
 FROM employees
