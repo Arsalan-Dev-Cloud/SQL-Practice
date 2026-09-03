@@ -21,13 +21,13 @@ WHERE department NOT IN ('HR','Marketing');
 
 #--------------Use of Between--------------
 
-1)-->
+--1-->
 SELECT *
 FROM employees
 WHERE salary BETWEEN 50000 AND 70000;
 #--Find salaries between ₹50,000 and ₹70,000.
 
-2)-->
+--2-->
 SELECT *
 FROM employees
 WHERE age BETWEEN 23 AND 28;

@@ -25,7 +25,7 @@ VALUES
 
 #-----------Use of LIKE operator--------------
 
-1)-->
+--1-->
 SELECT *
 FROM employees
 WHERE name LIKE 'A%';
